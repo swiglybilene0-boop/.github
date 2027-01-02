@@ -1,0 +1,12 @@
+{
+    "name": "Validate documentation typo fixes",
+    "description": "Lint Markdown changes in pull requests and on pushes",
+    "iconName": "tob-default",
+    "categories": [
+        "Markdown",
+        "Documentation"
+    ],
+    "filePatterns": [
+        "\\.md$"
+    ]
+}

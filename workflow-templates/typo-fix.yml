@@ -1,0 +1,33 @@
+# IMPORTANT: Read and understand this template fully before applying it.
+
+name: Validate documentation typo fixes
+
+on:
+  push:
+    branches: [ $default-branch ]
+  pull_request:
+    branches: [ $default-branch ]
+
+jobs:
+  markdownlint:
+    name: Lint Markdown
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Markdownlint configuration
+        run: |
+          curl \
+            https://raw.githubusercontent.com/trailofbits/.github/main/configs/default.markdownlint.jsonc \
+              > /tmp/default.markdownlint.jsonc
+
+      - name: Run Markdownlint
+        uses: DavidAnson/markdownlint-cli2-action@v9
+        with:
+          command: config
+          globs: |
+            /tmp/default.markdownlint.jsonc
+            **/*.md

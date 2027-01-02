@@ -25,6 +25,16 @@ Learn more about [creating starter workflows](https://docs.github.com/en/actions
 This is an example of using our pip-audit starter workflow:
 <img width="966" alt="image" src="https://user-images.githubusercontent.com/12104969/223135447-5128b4ed-c9d2-44cf-80c6-1395a555edde.png">
 
+## Documentation typo fixes
+
+Repositories using this organization profile can report documentation typo fixes
+from **Issues -> New issue -> Documentation typo fix**. The form collects the
+affected file or page, current text, suggested correction, and issue type.
+
+The **Validate documentation typo fixes** starter workflow adds Markdown linting
+for pushes and pull requests targeting the default branch. It checks Markdown
+without automatically rewriting files or creating commits.
+
 ## profile
 
 Our [Github organization's](https://github.com/trailofbits) public profile.
