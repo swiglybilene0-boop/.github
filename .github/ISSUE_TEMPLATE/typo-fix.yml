@@ -1,0 +1,58 @@
+name: Documentation typo fix
+description: Report a spelling, grammar, or documentation formatting issue.
+title: "[Typo]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the documentation. Please include enough information for a maintainer to locate and verify the typo.
+  - type: input
+    id: location
+    attributes:
+      label: File or page
+      description: Provide the repository-relative path or documentation URL.
+      placeholder: docs/example.md
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Paste the text that needs to be corrected.
+      placeholder: "The `writting` is..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested correction
+      description: Provide the corrected text or a clear description of the fix.
+      placeholder: "The `writing` is..."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add a screenshot or any context that helps explain the issue.
+    validations:
+      required: false
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Issue type
+      options:
+        - Spelling or grammar
+        - Incorrect information
+        - Formatting or broken markup
+        - Broken or incorrect link
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched for an existing issue that reports this typo.
+          required: true
